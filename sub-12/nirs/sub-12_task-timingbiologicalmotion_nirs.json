@@ -1,0 +1,11 @@
+{
+  "TaskName": "timingbiologicalmotion",
+  "SamplingFrequency": 3.90625,
+  "NIRSChannelCount": 86,
+  "NIRSSourceOptodeCount": 14,
+  "NIRSDetectorOptodeCount": 16,
+  "RecordingDuration": 2881.28,
+  "RecordingType": "continuous",
+  "Manufacturer": "NIRx Medizintechnik GmbH",
+  "ManufacturersModelName": "NIRScout System"
+}

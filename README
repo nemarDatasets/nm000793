@@ -1,0 +1,60 @@
+# Gmgiorjiani/Timing_BiologicalMotion_fNIRSdataset
+
+Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+
+## Original description (repository metadata, shortened)
+
+Available fNIRS dataset collected by and published in Giorjiani et al., 2020 - doi:
+
+## Source
+
+- Repository: github (github:gmgiorjiani/timing_biologicalmotion_fnirsdataset)
+- URL: https://github.com/Gmgiorjiani/Timing_BiologicalMotion_fNIRSdataset
+- Creators (repository metadata): Gmgiorjiani
+- Publication year: 2021
+- Licence stated by the source: unknown (no licence stated; private copy, not for redistribution)
+- Associated paper: doi:10.1007/s00221-020-05904-w (Differences in perceived durations between plausible biological and non-biological stimuli) [repository metadata (DOI in repository text)]
+
+## Contents of this copy
+
+- Recordings converted: 17 of 17 selected (nirx files in the release); subjects: 17; total duration: 13.384 h.
+- fNIRS recording files found by the census, by format: {'nirs': 1, 'nirx': 17}. Only the nirx files were converted.
+- Other files in the release, not converted (file type: count, from the census inventory): {'mat': 3, 'rproj': 1, 'nirs': 1}. They stay available from the source repository.
+- Tasks (BIDS task labels): timingbiologicalmotion.
+- Device (census): NIRx.
+- Wavelengths (census, nm): 2.
+- Signal type (census): raw CW intensity (Homer .nirs d); raw CW intensity (NIRx .wl1/.wl2).
+- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWAMPLITUDE': 1462}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
+
+## Participants
+
+- participants.tsv lists the 17 converted subjects. No per-subject demographic table was found in the release, so only participant_id is given.
+
+## Conversion
+
+- NIRx exports (.hdr + .wl1/.wl2) were written to SNIRF 1.1: channels are the S-D-Mask pairs in S-D-Key order, time = sample index / SamplingRate, events from the header marker table (or .evt file); durations are n/a.
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
+- 17 of 17 converted files open with mne.io.read_raw_snirf (MNE-Python).
+- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
+- Notes from the readers: NIRx export: events from hdr; positions (probeInfo.mat) not converted; NIRx header Wavelengths=2 states the number of wavelengths, not their values; probe wavelengths [760.0, 850.0] nm (the source file gives only wavelength indices) from same release: s01/NIRS-2016-10_002.hdr Wavelengths="760 850" (Device NIRScout 16x24) and s01 .nirs SD.Lambda [760 850]; headers s02-s17 (Device "NIRScout System", same study and probe: 16 sources x 16 detectors, 3.90625 Hz) state only the count Wavelengths=2 (s02 _config.txt waveLength_N=2). The nm for s02-s17 are therefore taken from s01 of the same release; the paper (Exp Brain Res 2021) was not reachable to confirm..
+
+## Optode positions
+
+- The converted recording files carry no optode positions. Probe layouts or positions kept in other files of the release (for example probeInfo.mat or layout files) are not converted; optodes.tsv lists the optodes with n/a coordinates.
+- Census position class: (a) MNI / template 3D.
+
+## Events
+
+- 3066 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
+- Condition labels found by the census (in the release files; not necessarily in events.tsv): 10; 11; 12; 13; 2; 3; 4; 5; 6; 7; 8; 9.
+
+## Known gaps
+
+- no licence stated by the source.
+- each .wl1/.wl2 is released zipped individually (<stem>.wl1.zip, <stem>.wl2.zip) next to the plain .hdr/.evt.
+- headers of s02-s17 state only the number of wavelengths (Wavelengths=2); 760/850 nm taken from s01 of the same release.
+- s01 also has a Homer .nirs export, .dat/.avg nirsLab derivatives; not converted (same recording).
+- Triggers/<subject>.txt (event label + onset frame, labels explained in Triggers/READ_ME.txt) not merged; events come from the NIRx header/evt.
+- Detectors_and_Probes/ (probeInfo.mat, .dat) not converted.
+
