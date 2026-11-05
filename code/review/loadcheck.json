@@ -1,0 +1,478 @@
+{
+ "id": "github_gmgiorjiani_timing_biologicalmotion_fnirsdataset",
+ "n_files": 17,
+ "checked": 17,
+ "files": [
+  {
+   "file": "sub-01/nirs/sub-01_task-timingbiologicalmotion_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 86,
+   "types": {
+    "fnirs_cw_amplitude": 86
+   },
+   "n_fnirs": 86,
+   "sfreq": 3.90625,
+   "n_times": 10743,
+   "sidecar_sfreq": 3.90625,
+   "sfreq_match": true,
+   "events_tsv": 180,
+   "annotations": 180,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.1906833
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-02/nirs/sub-02_task-timingbiologicalmotion_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 86,
+   "types": {
+    "fnirs_cw_amplitude": 86
+   },
+   "n_fnirs": 86,
+   "sfreq": 3.9062500000000004,
+   "n_times": 11626,
+   "sidecar_sfreq": 3.90625,
+   "sfreq_match": true,
+   "events_tsv": 181,
+   "annotations": 181,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 1.5981664
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-03/nirs/sub-03_task-timingbiologicalmotion_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 86,
+   "types": {
+    "fnirs_cw_amplitude": 86
+   },
+   "n_fnirs": 86,
+   "sfreq": 3.90625,
+   "n_times": 11696,
+   "sidecar_sfreq": 3.90625,
+   "sfreq_match": true,
+   "events_tsv": 180,
+   "annotations": 180,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 1.3336624000000001
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-04/nirs/sub-04_task-timingbiologicalmotion_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 86,
+   "types": {
+    "fnirs_cw_amplitude": 86
+   },
+   "n_fnirs": 86,
+   "sfreq": 3.90625,
+   "n_times": 10693,
+   "sidecar_sfreq": 3.90625,
+   "sfreq_match": true,
+   "events_tsv": 179,
+   "annotations": 179,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.11029655
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-05/nirs/sub-05_task-timingbiologicalmotion_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 86,
+   "types": {
+    "fnirs_cw_amplitude": 86
+   },
+   "n_fnirs": 86,
+   "sfreq": 3.9062500000000004,
+   "n_times": 11219,
+   "sidecar_sfreq": 3.90625,
+   "sfreq_match": true,
+   "events_tsv": 181,
+   "annotations": 181,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0804344
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-06/nirs/sub-06_task-timingbiologicalmotion_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 86,
+   "types": {
+    "fnirs_cw_amplitude": 86
+   },
+   "n_fnirs": 86,
+   "sfreq": 3.90625,
+   "n_times": 10792,
+   "sidecar_sfreq": 3.90625,
+   "sfreq_match": true,
+   "events_tsv": 180,
+   "annotations": 180,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.1952699
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-07/nirs/sub-07_task-timingbiologicalmotion_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 86,
+   "types": {
+    "fnirs_cw_amplitude": 86
+   },
+   "n_fnirs": 86,
+   "sfreq": 3.9062500000000004,
+   "n_times": 11235,
+   "sidecar_sfreq": 3.90625,
+   "sfreq_match": true,
+   "events_tsv": 180,
+   "annotations": 180,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.086474
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-08/nirs/sub-08_task-timingbiologicalmotion_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 86,
+   "types": {
+    "fnirs_cw_amplitude": 86
+   },
+   "n_fnirs": 86,
+   "sfreq": 3.90625,
+   "n_times": 11093,
+   "sidecar_sfreq": 3.90625,
+   "sfreq_match": true,
+   "events_tsv": 181,
+   "annotations": 181,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.20864529999999998
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-09/nirs/sub-09_task-timingbiologicalmotion_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 86,
+   "types": {
+    "fnirs_cw_amplitude": 86
+   },
+   "n_fnirs": 86,
+   "sfreq": 3.90625,
+   "n_times": 10225,
+   "sidecar_sfreq": 3.90625,
+   "sfreq_match": true,
+   "events_tsv": 181,
+   "annotations": 181,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.12885015
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-10/nirs/sub-10_task-timingbiologicalmotion_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 86,
+   "types": {
+    "fnirs_cw_amplitude": 86
+   },
+   "n_fnirs": 86,
+   "sfreq": 3.90625,
+   "n_times": 10829,
+   "sidecar_sfreq": 3.90625,
+   "sfreq_match": true,
+   "events_tsv": 180,
+   "annotations": 180,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.38936605
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-11/nirs/sub-11_task-timingbiologicalmotion_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 86,
+   "types": {
+    "fnirs_cw_amplitude": 86
+   },
+   "n_fnirs": 86,
+   "sfreq": 3.90625,
+   "n_times": 10941,
+   "sidecar_sfreq": 3.90625,
+   "sfreq_match": true,
+   "events_tsv": 180,
+   "annotations": 180,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.11240245
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-12/nirs/sub-12_task-timingbiologicalmotion_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 86,
+   "types": {
+    "fnirs_cw_amplitude": 86
+   },
+   "n_fnirs": 86,
+   "sfreq": 3.9062500000000004,
+   "n_times": 11255,
+   "sidecar_sfreq": 3.90625,
+   "sfreq_match": true,
+   "events_tsv": 180,
+   "annotations": 180,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.100064
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-13/nirs/sub-13_task-timingbiologicalmotion_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 86,
+   "types": {
+    "fnirs_cw_amplitude": 86
+   },
+   "n_fnirs": 86,
+   "sfreq": 3.906250000000001,
+   "n_times": 10855,
+   "sidecar_sfreq": 3.90625,
+   "sfreq_match": true,
+   "events_tsv": 181,
+   "annotations": 181,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.1468566
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-14/nirs/sub-14_task-timingbiologicalmotion_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 86,
+   "types": {
+    "fnirs_cw_amplitude": 86
+   },
+   "n_fnirs": 86,
+   "sfreq": 3.90625,
+   "n_times": 10992,
+   "sidecar_sfreq": 3.90625,
+   "sfreq_match": true,
+   "events_tsv": 181,
+   "annotations": 181,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.26854305
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-15/nirs/sub-15_task-timingbiologicalmotion_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 86,
+   "types": {
+    "fnirs_cw_amplitude": 86
+   },
+   "n_fnirs": 86,
+   "sfreq": 3.9062500000000004,
+   "n_times": 11459,
+   "sidecar_sfreq": 3.90625,
+   "sfreq_match": true,
+   "events_tsv": 180,
+   "annotations": 180,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.20621420000000001
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-16/nirs/sub-16_task-timingbiologicalmotion_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 86,
+   "types": {
+    "fnirs_cw_amplitude": 86
+   },
+   "n_fnirs": 86,
+   "sfreq": 3.90625,
+   "n_times": 11272,
+   "sidecar_sfreq": 3.90625,
+   "sfreq_match": true,
+   "events_tsv": 180,
+   "annotations": 180,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.01924105
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-17/nirs/sub-17_task-timingbiologicalmotion_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 86,
+   "types": {
+    "fnirs_cw_amplitude": 86
+   },
+   "n_fnirs": 86,
+   "sfreq": 3.9062500000000004,
+   "n_times": 11290,
+   "sidecar_sfreq": 3.90625,
+   "sfreq_match": true,
+   "events_tsv": 181,
+   "annotations": 181,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.34525075000000005
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  }
+ ],
+ "n_bad": 0,
+ "types_total": {
+  "fnirs_cw_amplitude": 1462
+ },
+ "sfreqs": [
+  3.90625,
+  3.9062500000000004,
+  3.906250000000001
+ ],
+ "annotations_total": 3066,
+ "verdict": "LOAD_OK",
+ "seconds": 10.3
+}

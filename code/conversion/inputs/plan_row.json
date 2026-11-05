@@ -1,0 +1,18 @@
+{
+ "id": "github_gmgiorjiani_timing_biologicalmotion_fnirsdataset",
+ "cid": "github:gmgiorjiani/timing_biologicalmotion_fnirsdataset",
+ "decision": "convert",
+ "reason": "",
+ "family": "homer_nirs",
+ "fam_order": "2",
+ "hours": "13.38",
+ "participants": "17",
+ "format": "nirs; nirx",
+ "device": "NIRx",
+ "licence": "unknown",
+ "size_gb": "0.4",
+ "n_files": "163",
+ "bids_compliant": "no",
+ "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/github/gmgiorjiani_timing_biologicalmotion_fnirsdataset",
+ "title": "Gmgiorjiani/Timing_BiologicalMotion_fNIRSdataset"
+}

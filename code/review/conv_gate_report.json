@@ -1,0 +1,45 @@
+{
+ "id": "github_gmgiorjiani_timing_biologicalmotion_fnirsdataset",
+ "cid": "github:gmgiorjiani/timing_biologicalmotion_fnirsdataset",
+ "validator": {
+  "rc": 0,
+  "errors": 0,
+  "warnings": 478,
+  "codes": {
+   "warning:SIDECAR_KEY_RECOMMENDED": 323,
+   "warning:JSON_KEY_RECOMMENDED": 154,
+   "warning:TOO_FEW_AUTHORS": 1
+  },
+  "schema": "1.2.7",
+  "validator": null
+ },
+ "roundtrip": {
+  "n": 17,
+  "ok": 17,
+  "data_exact": 17,
+  "n_times_ok": 17,
+  "time_equal": 17,
+  "mne_ok": 17
+ },
+ "events": {
+  "expected": 3066,
+  "tsv": 3066,
+  "src_stim_rows": 3066,
+  "duplicate_rows": 0,
+  "placeholder_rows": 0,
+  "from_source_events_tsv": 0
+ },
+ "warnings": [],
+ "privacy": {
+  "n_files": 108,
+  "findings": 0,
+  "kinds": {},
+  "tokens_checked": 0
+ },
+ "files": 108,
+ "bytes": 135539684,
+ "subjects": 17,
+ "hours": 13.384,
+ "verdict": "GATE_OK",
+ "reasons": []
+}

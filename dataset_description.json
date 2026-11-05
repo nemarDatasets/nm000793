@@ -1,5 +1,5 @@
 {
-  "Name": "Gmgiorjiani/Timing_BiologicalMotion_fNIRSdataset",
+  "Name": "fNIRS during timing of biological motion (Giorjiani 2021)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "unknown",

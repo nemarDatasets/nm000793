@@ -1,0 +1,59 @@
+{
+ "id": "github_gmgiorjiani_timing_biologicalmotion_fnirsdataset",
+ "qc_version": "qc-1",
+ "tree": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work/github_gmgiorjiani_timing_biologicalmotion_fnirsdataset/bids",
+ "n_recordings": 17,
+ "n_read": 17,
+ "read_errors": [],
+ "by_type": {
+  "raw": {
+   "recordings": 17,
+   "verdict": "OK",
+   "verdict_counts": {
+    "OK": 17
+   },
+   "reasons": {},
+   "units_channels_tsv": {
+    "n/a": 1462
+   },
+   "units_snirf": {
+    "none": 1462
+   },
+   "median_channel_sd_p50": 0.0131788,
+   "median_channel_sd_range": [
+    0.00538156,
+    0.0410943
+   ],
+   "median_level_p50": 0.179468,
+   "magnitude_suggests": {},
+   "flag_examples": []
+  }
+ },
+ "sampling": {
+  "sfreq_sidecar": {
+   "3.90625": 17
+  },
+  "n_mismatch_gt1pct": 0,
+  "max_rel_err": 0.0,
+  "time_unit": {
+   "s": 17
+  },
+  "n_time_not_increasing": 0,
+  "n_time_gaps": 0,
+  "n_duration_mismatch": 0,
+  "examples": []
+ },
+ "events": {
+  "recordings_with_events_tsv": 17,
+  "events_total": 3066,
+  "n_nonnumeric_onset": 0,
+  "n_before_start": 0,
+  "n_after_end": 0,
+  "n_end_after_recording": 0,
+  "recordings_units_suspect": {},
+  "examples_outside": []
+ },
+ "problems": [],
+ "verdict": "OK",
+ "seconds": 3.6
+}
