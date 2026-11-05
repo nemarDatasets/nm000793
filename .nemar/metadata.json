@@ -1,9 +1,36 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "fNIRS during timing of biological motion (Giorjiani 2021)",
+  "description": "A functional near-infrared spectroscopy (fNIRS) dataset recorded from 17 participants during a task on timing of biological motion, in which perceived durations of plausible biological and non-biological stimuli were compared. Recordings were made with a NIRx system (760 and 850 nm, 16 sources and 16 detectors, 3.9 Hz) and converted to BIDS-NIRS in SNIRF format. The dataset contains 3066 events across all runs.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRScout system using 16 sources and 16 detectors at two wavelengths (760 and 850 nm) and a sampling rate of 3.90625 Hz. Raw NIRx exports were converted to SNIRF 1.1, with events taken from the header marker table.",
+  "license": "unknown",
+  "dataset_type": "raw",
   "authors": {
     "Gmgiorjiani": {}
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "near-infrared spectroscopy"
+    },
+    {
+      "term": "biological motion"
+    },
+    {
+      "term": "Time Perception",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D013998"
+    },
+    {
+      "term": "duration perception"
+    },
+    {
+      "term": "SNIRF"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.1007/s00221-020-05904-w",
@@ -21,40 +48,34 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Gmgiorjiani/Timing_BiologicalMotion_fNIRSdataset",
-  "license": "unknown",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
-    "129 MB (18 files)"
+    "509 MB (163 files)"
   ],
   "formats": [
+    ".avg",
+    ".dat",
+    ".evt",
+    ".hdr",
+    ".inf",
     ".json",
+    ".mat",
+    ".md",
+    ".nirs",
+    ".png",
+    ".py",
+    ".rproj",
+    ".set",
+    ".sh",
     ".snirf",
-    ".tsv"
+    ".tpl",
+    ".tsv",
+    ".txt",
+    ".zip"
   ],
-  "description": "A functional near-infrared spectroscopy (fNIRS) dataset from 17 participants performing a timing task with biological and non-biological motion stimuli, originally released alongside a study of perceived duration differences between plausible biological and non-biological stimuli. This copy was converted to BIDS-NIRS (SNIRF) from NIRx continuous-wave recordings (760 and 850 nm, 16 sources x 16 detectors) and includes event markers from the recordings.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRScout system (16 sources, 16 detectors, 3.90625 Hz, two wavelengths) while participants performed a timing task. NIRx files were converted to SNIRF 1.1 without filtering or resampling, and events were taken from the header marker table.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "biological motion"
-    },
-    {
-      "term": "time perception"
-    },
-    {
-      "term": "duration perception"
-    },
-    {
-      "term": "near-infrared spectroscopy"
-    }
-  ],
-  "source_hash": "d0d7382b2f5b48c33e5708468e7bbb495c2cb486d5f172563190221556a989a6"
+  "source_hash": "33393fcc5119ae9ee3a4ee9dbf41487216ca937955b9b7319d5792f764c770b5"
 }
