@@ -7,5 +7,6 @@
   "RecordingDuration": 2750.21,
   "RecordingType": "continuous",
   "Manufacturer": "NIRx Medizintechnik GmbH",
-  "ManufacturersModelName": "NIRScout 16x24"
+  "ManufacturersModelName": "NIRScout 16x24",
+  "NIRSPlacementScheme": "montage relative to the 10-10 system, over superior temporal sulcus (bilateral), middle temporal gyrus (bilateral) (see README)"
 }

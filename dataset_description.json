@@ -23,5 +23,8 @@
       "URL": "https://github.com/Gmgiorjiani/Timing_BiologicalMotion_fNIRSdataset"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1007/s00221-020-05904-w)."
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1007/s00221-020-05904-w).",
+  "EthicsApprovals": [
+    "protocols in the three experiments herein reported were approved by the Institutional Review Board of Federal University of ABC"
+  ]
 }
