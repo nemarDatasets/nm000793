@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS during timing of biological motion (Giorjiani 2021)",
-  "description": "A functional near-infrared spectroscopy (fNIRS) dataset recorded from 17 participants during a task on timing of biological motion, in which perceived durations of plausible biological and non-biological stimuli were compared. Recordings were made with a NIRx system (760 and 850 nm, 16 sources and 16 detectors, 3.9 Hz) and converted to BIDS-NIRS in SNIRF format. The dataset contains 3066 events across all runs.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRScout system using 16 sources and 16 detectors at two wavelengths (760 and 850 nm) and a sampling rate of 3.90625 Hz. Raw NIRx exports were converted to SNIRF 1.1, with events taken from the header marker table.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 17 adult participants performing a prospective temporal reproduction task with biological and non-biological movie clips. Data were acquired with a NIRx NIRScout system (760/850 nm, 3.9 Hz) using a montage over the superior and middle temporal regions. The recordings were converted to BIDS-NIRS (SNIRF) from the original public release and include event markers for stimulus presentation.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRScout system at 3.90625 Hz using 14 sources and 16 detectors (43 channels) at 760 and 850 nm. The montage was placed relative to the 10-10 system over the bilateral superior temporal sulcus and middle temporal gyrus. Participants performed prospective temporal reproduction of biological and non-biological movie clips.",
   "license": "unknown",
   "dataset_type": "raw",
   "authors": {
@@ -14,9 +14,6 @@
       "term": "fNIRS"
     },
     {
-      "term": "near-infrared spectroscopy"
-    },
-    {
       "term": "biological motion"
     },
     {
@@ -25,7 +22,10 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D013998"
     },
     {
-      "term": "duration perception"
+      "term": "temporal reproduction"
+    },
+    {
+      "term": "superior temporal sulcus"
     },
     {
       "term": "SNIRF"
@@ -77,5 +77,5 @@
     ".txt",
     ".zip"
   ],
-  "source_hash": "33393fcc5119ae9ee3a4ee9dbf41487216ca937955b9b7319d5792f764c770b5"
+  "source_hash": "e10b2633043ea9715f6f30834755dca0739fd47c69a047ac631df87634874483"
 }
