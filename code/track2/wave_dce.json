@@ -1,0 +1,82 @@
+{
+ "base": "d2d150f725ce63d1cb48c641a1a617ec5f1ebe11",
+ "code_version": "a17591289f1dda71b4838fa56f2f093f1352b59f manifest_sha256=ca481ff5ff41d5d956df9545dfc9539f90f2e34dd72dd1d8e2d4577ffb4e4984",
+ "inputs": {
+  "C": {
+   "base": "d2d150f725ce63d1cb48c641a1a617ec5f1ebe11",
+   "json_sha256": "fb47ac3af955fcaacd55c561e1ea63d9c0a12a716701837f184dfa11d17fdf70",
+   "path": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/audit317/wave_c_1111/levels/nm000793.json",
+   "ready_sha256": "0a933fcc565e58123da8287d7432cac4b69039939ecd53f9dc7150008dead420"
+  }
+ },
+ "payloads_added": [
+  "C"
+ ],
+ "payloads_skipped": {
+  "D": "privacy screen flagged the montage text: date"
+ },
+ "results": {
+  "C": {
+   "codes_added": 13,
+   "column": "trial_type",
+   "evidence": [
+    {
+     "code": "12",
+     "quote": "Event frame values mark the onset of each event. The possible events/labels are:",
+     "source": "sourcedata/github_gmgiorjiani_timing_biologicalmotion_fnirsdataset/fNIRS_Datase/Triggers/READ_ME.txt"
+    },
+    {
+     "code": "12",
+     "quote": "- 12 Temporal reproduction onset",
+     "source": "sourcedata/github_gmgiorjiani_timing_biologicalmotion_fnirsdataset/fNIRS_Datase/Triggers/READ_ME.txt"
+    },
+    {
+     "code": "13",
+     "quote": "- 13 Inter-stimuli interval onset",
+     "source": "sourcedata/github_gmgiorjiani_timing_biologicalmotion_fnirsdataset/fNIRS_Datase/Triggers/READ_ME.txt"
+    },
+    {
+     "code": "*",
+     "finding": "round 1: 2 code(s) with a stated meaning, unmapped 11.",
+     "quote": "",
+     "source": "C/levels/nm000793.json (wave C round 1, READY; snapshot C/c2/r1_snapshot)"
+    },
+    {
+     "code": "*",
+     "finding": "event_codes status partial; mapped 2; papers: 10.1007/s00221-020-05904-w (not_accessible); 10.1101/664193 (not_accessible); github:Gmgiorjiani/Timing_BiologicalMotion_fNIRSdataset (deposit_txt)",
+     "quote": "",
+     "source": "audit317/paper_montage_1111/evidence/nm000793.json (paper round, miner E1)"
+    }
+   ],
+   "existing_differs": 0,
+   "files_changed": [
+    "task-timingbiologicalmotion_events.json"
+   ],
+   "n_levels": 13,
+   "payload_base": "d2d150f725ce63d1cb48c641a1a617ec5f1ebe11",
+   "per_file": [
+    {
+     "codes_added": 13,
+     "file": "task-timingbiologicalmotion_events.json",
+     "how": "Levels added"
+    }
+   ],
+   "status": "added",
+   "unmapped": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ]
+  }
+ },
+ "rule": "additions only: new text files under derivatives/fnirs-montage/; Levels added to existing events.json files where the column had no Levels or a code was missing; participants.tsv columns added or n/a cells filled, descriptions added to participants.json; no existing key, value or cell changed; every payload checked for base drift against the live main this commit is built on",
+ "written_by": "fnirs_bids.track2_dce build-dce (private NEMAR enrichment, Track 2 wave DCE)"
+}
