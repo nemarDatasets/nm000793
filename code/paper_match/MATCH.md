@@ -2,7 +2,7 @@
 
 - Paper: Giuliana Martinatti Giorjiani (first author) (2020). Differences in perceived durations between plausible biological and non-biological stimuli. Experimental Brain Research. https://doi.org/10.1007/s00221-020-05904-w
 - Association: confirmed (N: Experiment III used the 17 participants of Experiment I / deposit 17 sub-* folders, 17 recordings; task: prospective temporal reproduction of biological / non-biological movie clips (Experiment III) / deposit TaskName timingbiologicalmotion; triggers README: [...]; device: NIRScout 16x16 (NIRx), 43 channels, 14 sources, 16 detectors / deposit NIRScout (NIRx), 3.90625 Hz, 760/850; 14 sources, 16 detectors, 43 pairs; authors: Giorjiani GM (first author) / deposit GitHub Gmgiorjiani/Timing_BiologicalMotion_fNIRSdataset; ReferencesAndLinks doi 10.1007/s00221-020-05904-w; dates: bioRxiv June 2019; Exp Brain Res 2020 / deposit GitHub release (2021)).
-- Match made by the facts lane against commit 74ec5b686087037a20d962c1cae9ac591df42540; written into the deposit by the paperenrich writer lane (subagent 9150a19c).
+- Checked against commit 74ec5b686087 of this dataset.
 - Licence of the copy used: cc-by-nc-nd (no redistribution: quotes cut to 200 characters).
 - Quotes are verbatim from the paper/report; quotes that the privacy screen flags are withheld (source/page kept).
 - Verdicts: agree = same value; fill = stated by the paper/report, missing in the deposit; disagree = different value (the data are kept; see README Known issues).

@@ -1,3 +1,6 @@
+1.0.7
+  - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
+
 1.0.6
   - 2 MATLAB source files replaced by reviewed masked copies (names inside stored directory paths).
   - The superseded objects stay stored and are listed for deletion.
