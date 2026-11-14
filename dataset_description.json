@@ -1,10 +1,12 @@
 {
-  "Name": "fNIRS during timing of biological motion (Giorjiani 2021)",
+  "Name": "fNIRS during time reproduction of biological and non-biological motion in healthy young adults (Giorjiani et al. 2021)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "unknown",
   "Authors": [
-    "Gmgiorjiani"
+    "Giuliana Martinatti Giorjiani",
+    "Claudinei Eduardo Biazoli",
+    "Marcelo Salvador Caetano"
   ],
   "ReferencesAndLinks": [
     "https://github.com/Gmgiorjiani/Timing_BiologicalMotion_fNIRSdataset",
@@ -14,7 +16,7 @@
     {
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
       "Version": "c23d9f42a1",
-      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
+      "CodeURL": "https://github.com/nemarDatasets/nm000793/tree/main/code",
       "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
     }
   ],

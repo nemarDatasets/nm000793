@@ -1,6 +1,10 @@
-# fNIRS during timing of biological motion (Giorjiani 2021)
+# fNIRS during time reproduction of biological and non-biological motion in healthy young adults (Giorjiani et al. 2021)
+
+[![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1007%2Fs00221--020--05904--w-blue)](https://doi.org/10.1007/s00221-020-05904-w)
 
 Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+
+Associated paper: Giorjiani et al. (2021). Differences in perceived durations between plausible biological and non-biological stimuli. Experimental Brain Research. https://doi.org/10.1007/s00221-020-05904-w
 
 ## Original description (repository metadata, shortened)
 

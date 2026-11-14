@@ -1,3 +1,10 @@
+1.0.8
+  - Name changed to "fNIRS during time reproduction of biological and non-biological motion in healthy young adults (Giorjiani et al. 2021)" (was "fNIRS during timing of biological motion (Giorjiani 2021)"); README title updated to match
+  - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
+  - Paper DOI badge added to README (for the EEGDash 'Read paper' link)
+  - Citation line with the publication year added to README (for the EEGDash year field)
+  - Authors: the repository account name was replaced by the author list of the associated paper (doi:10.1007/s00221-020-05904-w)
+
 1.0.7
   - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
 
