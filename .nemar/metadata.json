@@ -1,22 +1,22 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
-  "title": "fNIRS during timing of biological motion (Giorjiani 2021)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 17 adult participants performing a prospective temporal reproduction task with biological and non-biological movie clips. It accompanies a study of differences in perceived duration between plausible biological and non-biological stimuli. Data were recorded with a NIRx NIRScout system and converted to BIDS-NIRS (SNIRF) format.",
-  "methods_description": "fNIRS was recorded with a NIRx NIRScout system (14 sources, 16 detectors, 43 channels, 3.90625 Hz, 760/850 nm) using a cap placed relative to the 10-10 system over bilateral superior temporal sulcus and middle temporal gyrus. Participants performed a prospective temporal reproduction task with biological and non-biological movie clips. Raw continuous-wave intensity data were converted to SNIRF without filtering or resampling.",
+  "pipeline_stage": "enriched",
+  "title": "fNIRS during time reproduction of biological and non-biological motion in healthy young adults (Giorjiani et al. 2021)",
+  "description": "This dataset contains continuous-wave fNIRS recordings from 17 healthy young adults performing a prospective time reproduction task with biological and non-biological motion movie clips. Data were acquired with a NIRx NIRScout system (760/850 nm, 3.9 Hz) over temporal cortical regions including the superior temporal sulcus and middle temporal gyrus. The recordings support investigation of the neural correlates of perceived duration differences between plausible biological and non-biological stimuli, and are provided in BIDS-NIRS (SNIRF) format.",
+  "methods_description": "fNIRS was recorded with a NIRx NIRScout system (14 sources, 16 detectors, 43 channels, 3.90625 Hz, wavelengths 760 and 850 nm) using a cap with a montage based on the 10-10 system over bilateral superior temporal sulcus and middle temporal gyrus. Participants performed a prospective temporal reproduction task with biological and non-biological movie clips, and events were derived from NIRx header markers.",
   "license": "unknown",
   "dataset_type": "raw",
   "authors": {
-    "Gmgiorjiani": {}
+    "Gmgiorjiani": {},
+    "Giuliana Martinatti Giorjiani": {
+      "orcid": "0000-0001-5810-0408"
+    },
+    "Claudinei Eduardo Biazoli": {},
+    "Marcelo Salvador Caetano": {}
   },
   "keywords": [
     {
       "term": "fNIRS"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
       "term": "time perception"
@@ -25,10 +25,15 @@
       "term": "biological motion"
     },
     {
-      "term": "temporal reproduction"
+      "term": "time reproduction"
     },
     {
       "term": "superior temporal sulcus"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -48,13 +53,26 @@
       "relation_type": "IsDescribedBy"
     }
   ],
+  "funding_references": [
+    {
+      "funder_name": "Universidade Federal do ABC"
+    },
+    {
+      "funder_name": "Brazilian National Research Council",
+      "award_number": "465686/2014-1"
+    },
+    {
+      "funder_name": "São Paulo Research Foundation",
+      "award_number": "2014/50909-8"
+    }
+  ],
   "resource_type_general": "Dataset",
   "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
   "sizes": [
-    "509 MB (163 files)"
+    "515 MB (165 files)"
   ],
   "formats": [
     ".avg",
@@ -77,18 +95,5 @@
     ".txt",
     ".zip"
   ],
-  "funding_references": [
-    {
-      "funder_name": "Universidade Federal do ABC"
-    },
-    {
-      "funder_name": "Brazilian National Research Council",
-      "award_number": "465686/2014-1"
-    },
-    {
-      "funder_name": "São Paulo Research Foundation",
-      "award_number": "2014/50909-8"
-    }
-  ],
-  "source_hash": "e7c97181d4d322bbbd379980a9152e2f6fd52fa073fa078d1e4f2fa0100192c9"
+  "source_hash": "0276400f2226ea7cec874c58a12ac83d86edc5989f672507a3fe168e8c33cf9b"
 }
