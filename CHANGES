@@ -1,3 +1,6 @@
+1.0.9
+  - Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
+
 1.0.8
   - Name changed to "fNIRS during time reproduction of biological and non-biological motion in healthy young adults (Giorjiani et al. 2021)" (was "fNIRS during timing of biological motion (Giorjiani 2021)"); README title updated to match
   - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
