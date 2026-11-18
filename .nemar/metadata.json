@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "fNIRS during time reproduction of biological and non-biological motion in healthy young adults (Giorjiani et al. 2021)",
-  "description": "This dataset contains continuous-wave fNIRS recordings from 17 healthy young adults performing a prospective time reproduction task with biological and non-biological motion movie clips. Data were acquired with a NIRx NIRScout system (760/850 nm, 3.9 Hz) over temporal cortical regions including the superior temporal sulcus and middle temporal gyrus. The recordings support investigation of the neural correlates of perceived duration differences between plausible biological and non-biological stimuli, and are provided in BIDS-NIRS (SNIRF) format.",
-  "methods_description": "fNIRS was recorded with a NIRx NIRScout system (14 sources, 16 detectors, 43 channels, 3.90625 Hz, wavelengths 760 and 850 nm) using a cap with a montage based on the 10-10 system over bilateral superior temporal sulcus and middle temporal gyrus. Participants performed a prospective temporal reproduction task with biological and non-biological movie clips, and events were derived from NIRx header markers.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 17 healthy young adults performing a prospective time reproduction task with biological and non-biological motion movie clips. Recordings were made with a NIRx NIRScout system (760/850 nm, 3.9 Hz) over the superior and middle temporal regions. The data accompany a study of differences in perceived duration between plausible biological and non-biological stimuli, and were converted to BIDS-NIRS (SNIRF) from the public release.",
+  "methods_description": "fNIRS was recorded with a NIRx NIRScout system (14 sources, 16 detectors, 43 channels, 3.90625 Hz, wavelengths 760 and 850 nm) using a cap placed relative to the 10-10 system over bilateral superior temporal sulcus and middle temporal gyrus. Participants performed a prospective temporal reproduction task with biological and non-biological movie clips. NIRx exports were converted to SNIRF with events taken from the header marker tables.",
   "license": "unknown",
   "dataset_type": "raw",
   "authors": {
@@ -25,7 +25,7 @@
       "term": "biological motion"
     },
     {
-      "term": "time reproduction"
+      "term": "temporal reproduction"
     },
     {
       "term": "superior temporal sulcus"
@@ -95,5 +95,5 @@
     ".txt",
     ".zip"
   ],
-  "source_hash": "0276400f2226ea7cec874c58a12ac83d86edc5989f672507a3fe168e8c33cf9b"
+  "source_hash": "0e4557fe354d321eec7a274e4c5efc1976e3612d1b12a867946415168a991c87"
 }
