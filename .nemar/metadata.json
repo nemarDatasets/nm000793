@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "fNIRS during time reproduction of biological and non-biological motion in healthy young adults (Giorjiani et al. 2021)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 17 healthy young adults performing a prospective time reproduction task with biological and non-biological motion movie clips. Recordings were made with a NIRx NIRScout system (760/850 nm, 3.9 Hz) over the superior and middle temporal regions. The data accompany a study of differences in perceived duration between plausible biological and non-biological stimuli, and were converted to BIDS-NIRS (SNIRF) from the public release.",
-  "methods_description": "fNIRS was recorded with a NIRx NIRScout system (14 sources, 16 detectors, 43 channels, 3.90625 Hz, wavelengths 760 and 850 nm) using a cap placed relative to the 10-10 system over bilateral superior temporal sulcus and middle temporal gyrus. Participants performed a prospective temporal reproduction task with biological and non-biological movie clips. NIRx exports were converted to SNIRF with events taken from the header marker tables.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 17 healthy young adults performing a prospective time reproduction task with biological and non-biological motion movie clips. Recordings were acquired with a NIRx NIRScout system (760/850 nm, 3.9 Hz; 14 sources, 16 detectors, 43 channels) over temporal cortical regions, including the superior temporal sulcus and middle temporal gyrus. The data are converted to BIDS-NIRS (SNIRF) from a public release accompanying a study on differences in perceived duration between plausible biological and non-biological stimuli. Note: the device model is recorded as NIRScout 16x24 in the release headers but as 16x16 in the associated paper; the data were kept unchanged.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRScout system (14 sources, 16 detectors, 43 channels, 3.90625 Hz, wavelengths 760 and 850 nm) using a cap placed relative to the 10-10 system. Participants performed a prospective temporal reproduction task with biological and non-biological movie clips. NIRx exports were converted to SNIRF without filtering or resampling.",
   "license": "unknown",
   "dataset_type": "raw",
   "authors": {
@@ -31,9 +31,8 @@
       "term": "superior temporal sulcus"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "Near-Infrared Spectroscopy",
+      "subject_scheme": "MeSH"
     }
   ],
   "related_identifiers": [
@@ -93,7 +92,8 @@
     ".tpl",
     ".tsv",
     ".txt",
+    ".yml",
     ".zip"
   ],
-  "source_hash": "0e4557fe354d321eec7a274e4c5efc1976e3612d1b12a867946415168a991c87"
+  "source_hash": "8f91769b7459a09aab28ba4c7c92b432bc6bcb346929b66028f9fb20d9ed6df2"
 }
