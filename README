@@ -39,7 +39,6 @@ Available fNIRS dataset collected by and published in Giorjiani et al., 2020 - d
 - NIRx exports (.hdr + .wl1/.wl2) were written to SNIRF 1.1: channels are the S-D-Mask pairs in S-D-Key order, time = sample index / SamplingRate, events from the header marker table (or .evt file); durations are n/a.
 - Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
-- 17 of 17 converted files open with mne.io.read_raw_snirf (MNE-Python).
 - Notes from the readers: NIRx export: events from hdr; positions (probeInfo.mat) not converted; NIRx header Wavelengths=2 states the number of wavelengths, not their values; probe wavelengths [760.0, 850.0] nm (the source file gives only wavelength indices) from same release: s01/NIRS-2016-10_002.hdr Wavelengths="760 850" (Device NIRScout 16x24) and s01 .nirs SD.Lambda [760 850]; headers s02-s17 (Device "NIRScout System", same study and probe: 16 sources x 16 detectors, 3.90625 Hz) state only the count Wavelengths=2 (s02 _config.txt waveLength_N=2). The nm for s02-s17 are therefore taken from s01 of the same release; the paper (Exp Brain Res 2021) was not reachable to confirm..
 
 ## Optode positions
@@ -83,3 +82,6 @@ Available fNIRS dataset collected by and published in Giorjiani et al., 2020 - d
 ## Known issues
 
 - Paper/report check, device.model: the paper states NIRScout 16x16 (doi:10.1007/s00221-020-05904-w, page 17, paragraph 48); the deposited data show NIRScout System, NIRScout 16x24. The data were kept as released (raw data are the reference).
+## SNIRF container notes
+- Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered.
+- All 17 files open with `mne.io.read_raw_snirf` (MNE-Python 1.13.2) and pass the pysnirf2 validator; the data arrays are identical to the previous version.
