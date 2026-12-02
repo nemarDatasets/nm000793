@@ -1,14 +1,19 @@
-# fNIRS during time reproduction of biological and non-biological motion in healthy young adults (Giorjiani et al. 2021)
+# Gmgiorjiani/Timing_BiologicalMotion_fNIRSdataset
 
 [![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1007%2Fs00221--020--05904--w-blue)](https://doi.org/10.1007/s00221-020-05904-w)
 
-Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+NEMAR BIDS deposit converted from the public source release to BIDS-NIRS (BIDS 1.10, SNIRF) without signal changes. Please cite the original release (see Citation).
 
 Associated paper: Giorjiani et al. (2021). Differences in perceived durations between plausible biological and non-biological stimuli. Experimental Brain Research. https://doi.org/10.1007/s00221-020-05904-w
 
 ## Original description (repository metadata, shortened)
 
 Available fNIRS dataset collected by and published in Giorjiani et al., 2020 - doi:
+
+
+## Citation and contact
+
+Giuliana Martinatti Giorjiani, Claudinei Eduardo Biazoli, Marcelo Salvador Caetano. "Gmgiorjiani/Timing_BiologicalMotion_fNIRSdataset". https://github.com/Gmgiorjiani/Timing_BiologicalMotion_fNIRSdataset. This deposit is a signal-identical BIDS conversion of that release.
 
 ## Source
 
@@ -18,6 +23,17 @@ Available fNIRS dataset collected by and published in Giorjiani et al., 2020 - d
 - Publication year: 2021
 - Licence stated by the source: unknown (no licence stated; private copy, not for redistribution)
 - Associated paper: doi:10.1007/s00221-020-05904-w (Differences in perceived durations between plausible biological and non-biological stimuli) [repository metadata (DOI in repository text)]
+
+
+## Licence and ethics status (2026-12-01)
+
+- Licence recorded for this deposit: unknown. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (confirmation was requested from the author and is pending).
+- Ethics approvals recorded in dataset_description.json: protocols in the three experiments herein reported were approved by the Institutional Review Board of Federal University of ABC.
+
+
+## At a glance
+
+- 17 participant(s); 17 SNIRF recording(s); task(s): timingbiologicalmotion; device (sidecar): NIRx Medizintechnik GmbH NIRScout 16x24; sampling 3.90625 Hz (conversion is signal-identical; details in Conversion below).
 
 ## Contents of this copy
 
