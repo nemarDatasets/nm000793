@@ -2,102 +2,54 @@
 
 [![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1007%2Fs00221--020--05904--w-blue)](https://doi.org/10.1007/s00221-020-05904-w)
 
-NEMAR BIDS deposit converted from the public source release to BIDS-NIRS (BIDS 1.10, SNIRF) without signal changes. Please cite the original release (see Citation).
+BIDS-NIRS (`BIDS 1.10.0`, `DatasetType: raw`, SNIRF 1.1) conversion of the human functional near-infrared spectroscopy (fNIRS) recordings from Experiment III of Giorjiani, Biazoli, and Caetano (2021), published under `CC-BY-4.0` with written permission of all three dataset authors.
 
-Associated paper: Giorjiani et al. (2021). Differences in perceived durations between plausible biological and non-biological stimuli. Experimental Brain Research. https://doi.org/10.1007/s00221-020-05904-w
+Associated paper: Giorjiani, G. M., Biazoli, C. E., & Caetano, M. S. (2021). Differences in perceived durations between plausible biological and non-biological stimuli. *Experimental Brain Research*, 239, 161-173. https://doi.org/10.1007/s00221-020-05904-w
 
-## Original description (repository metadata, shortened)
+## Citation
 
-Available fNIRS dataset collected by and published in Giorjiani et al., 2020 - doi:
+Giuliana Martinatti Giorjiani, Claudinei Eduardo Biazoli, and Marcelo Salvador Caetano. "Gmgiorjiani/Timing_BiologicalMotion_fNIRSdataset". https://github.com/Gmgiorjiani/Timing_BiologicalMotion_fNIRSdataset/tree/bd32d44a19054b2a4c81d22412c83f679407143f. Please cite both the upstream data release and Giorjiani et al. (2021) (`https://doi.org/10.1007/s00221-020-05904-w`).
 
+## Source and conversion scope
 
-## Citation and contact
+- **Upstream repository (pinned commit):** https://github.com/Gmgiorjiani/Timing_BiologicalMotion_fNIRSdataset/tree/bd32d44a19054b2a4c81d22412c83f679407143f (commit `bd32d44a19054b2a4c81d22412c83f679407143f`, `2021-03-08`).
+- **Authors:** Giuliana Martinatti Giorjiani, Claudinei Eduardo Biazoli, Marcelo Salvador Caetano.
+- **Converted recordings included (`17` of `17` participants):** All `17` continuous NIRx recordings (`s01`–`s17`) from Experiment III were converted into `17` BIDS SNIRF 1.1 files (`sub-01` through `sub-17`, `task-timingbiologicalmotion`, total duration `13.384` hours).
+- **Upstream files omitted from this repository:** Redundant native NIRx exports (`17` `.hdr`, `17` `.inf`, `17` `.evt`, `17` `.tpl`, `17` `.set`, `34` `.wl1.zip`/`.wl2.zip` archives, and config/probe text files) that held participant name fields or day-level acquisition dates, `1` duplicate Homer `.nirs` export and `2` nirsLab `.dat`/`.avg` files for one participant, `3` MATLAB probe/layout files (`probeInfo.mat`), `1` RStudio project file (`.rproj`), `18` plain-text trigger files (`Triggers/`), and `1` converter label-mapping table were omitted from the public BIDS tree. All original files remain available at the pinned upstream GitHub commit above.
 
-Giuliana Martinatti Giorjiani, Claudinei Eduardo Biazoli, Marcelo Salvador Caetano. "Gmgiorjiani/Timing_BiologicalMotion_fNIRSdataset". https://github.com/Gmgiorjiani/Timing_BiologicalMotion_fNIRSdataset. This deposit is a signal-identical BIDS conversion of that release.
+## Licence and ethics status (2026-12-06)
 
-## Source
+- **Licence recorded for this deposit:** `CC-BY-4.0` (Creative Commons Attribution 4.0 International; see `LICENSE`). Although the upstream GitHub commit (`bd32d44a19054b2a4c81d22412c83f679407143f`) did not include a license file, all three authors (Giuliana Martinatti Giorjiani, Claudinei Eduardo Biazoli, and Marcelo Salvador Caetano) granted explicit written permission on `2026-12-05` to publish this BIDS copy on NEMAR under `CC-BY-4.0` (accepted by NEMAR Support on `2026-12-06`).
+- **Ethics approvals recorded in `dataset_description.json`:** `"protocols in the three experiments herein reported were approved by the Institutional Review Board of Federal University of ABC"` (verbatim from Giorjiani et al., 2021, `doi:10.1007/s00221-020-05904-w`).
 
-- Repository: github (github:gmgiorjiani/timing_biologicalmotion_fnirsdataset)
-- URL: https://github.com/Gmgiorjiani/Timing_BiologicalMotion_fNIRSdataset
-- Creators (repository metadata): Gmgiorjiani
-- Publication year: 2021
-- Licence stated by the source: unknown (no licence stated; private copy, not for redistribution)
-- Associated paper: doi:10.1007/s00221-020-05904-w (Differences in perceived durations between plausible biological and non-biological stimuli) [repository metadata (DOI in repository text)]
+## Dataset summary
 
-
-## Licence and ethics status (2026-12-01)
-
-- Licence recorded for this deposit: unknown. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (confirmation was requested from the author and is pending).
-- Ethics approvals recorded in dataset_description.json: protocols in the three experiments herein reported were approved by the Institutional Review Board of Federal University of ABC.
-
-
-## At a glance
-
-- 17 participant(s); 17 SNIRF recording(s); task(s): timingbiologicalmotion; device (sidecar): NIRx Medizintechnik GmbH NIRScout 16x24; sampling 3.90625 Hz (conversion is signal-identical; details in Conversion below).
-
-## Contents of this copy
-
-- Recordings converted: 17 of 17 selected (nirx files in the release); subjects: 17; total duration: 13.384 h.
-- fNIRS recording files found by the census, by format: {'nirs': 1, 'nirx': 17}. Only the nirx files were converted.
-- Other files in the release, not converted (file type: count, from the census inventory): {'mat': 3, 'rproj': 1, 'nirs': 1}. They stay available from the source repository.
-- Tasks (BIDS task labels): timingbiologicalmotion.
-- Device (census): NIRx.
-- Wavelengths (census, nm): 2.
-- Signal type (census): raw CW intensity (Homer .nirs d); raw CW intensity (NIRx .wl1/.wl2).
-- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWAMPLITUDE': 1462}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
-
-## Participants
-
-- participants.tsv lists the 17 converted subjects. No per-subject demographic table was found in the release, so only participant_id is given.
+- `17` participants (`sub-01`–`sub-17` in `participants.tsv`, matching the `17` healthy undergraduate participants of Experiment III in Giorjiani et al., 2021; `0` excluded).
+- `17` continuous raw CW-amplitude SNIRF 1.1 recordings (`sub-*/nirs/*_task-timingbiologicalmotion_nirs.snirf`), `13.384` hours total.
+- Task label: `timingbiologicalmotion` (prospective temporal reproduction of biological and non-biological motion movie clips at five frame rates: `0.2`, `0.4`, `6.4`, `12.8`, and `25.6` fps).
+- Acquisition hardware & sampling: NIRx Medizintechnik GmbH NIRScout (`14` sources `S1`–`S14`, `16` detectors `D1`–`D16`, `43` source-detector pairs across `2` wavelengths `760` nm and `850` nm = `86` `NIRSCWAMPLITUDE` channels per recording) sampled at `3.90625` Hz.
+- Signal units: `channels.tsv` `units` are `n/a` (uncalibrated raw continuous-wave detector amplitude as exported by NIRStar `.wl1`/`.wl2`; no filtering, resampling, optical-density conversion, or Beer-Lambert transformation was applied).
+- Privacy & timestamps: All `17` SNIRF headers store `MeasurementDate = "unknown"` and `MeasurementTime = "unknown"`, with de-identified `SubjectID` codes `01`–`17`. No acquisition dates are present in the repository.
 
 ## Conversion
 
-- NIRx exports (.hdr + .wl1/.wl2) were written to SNIRF 1.1: channels are the S-D-Mask pairs in S-D-Key order, time = sample index / SamplingRate, events from the header marker table (or .evt file); durations are n/a.
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The mapping from source codes to BIDS labels is included as sourcedata/subject_map.tsv (columns source_code and bids_label; the source codes are the folder or file codes of the public release).
-- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
-- Notes from the readers: NIRx export: events from hdr; positions (probeInfo.mat) not converted; NIRx header Wavelengths=2 states the number of wavelengths, not their values; probe wavelengths [760.0, 850.0] nm (the source file gives only wavelength indices) from same release: s01/NIRS-2016-10_002.hdr Wavelengths="760 850" (Device NIRScout 16x24) and s01 .nirs SD.Lambda [760 850]; headers s02-s17 (Device "NIRScout System", same study and probe: 16 sources x 16 detectors, 3.90625 Hz) state only the count Wavelengths=2 (s02 _config.txt waveLength_N=2). The nm for s02-s17 are therefore taken from s01 of the same release; the paper (Exp Brain Res 2021) was not reachable to confirm..
+- Native NIRx exports (`.hdr` + `.wl1`/`.wl2`) were converted to SNIRF 1.1 (`code/conversion/scripts/fnirs_bids/`): the `86` channels follow the `S-D-Mask` active pairs (`43` pairs x `2` wavelengths), `time = sample_index / 3.90625`, and raw `.wl1`/`.wl2` amplitude values were copied without filtering, resampling, cropping, or rescaling.
+- Wavelength metadata: `s01` explicitly recorded `Wavelengths="760 850"` nm in `.hdr` (and `[760, 850]` in its companion `.nirs` file), whereas `s02`–`s17` recorded only the wavelength count `Wavelengths=2` under the identical `14`-source, `16`-detector, `43`-pair NIRScout setup; `[760.0, 850.0]` nm from `s01` was therefore written to `s02`–`s17`.
+- Hardware model note: Giorjiani et al. (2021) describe the instrument as `NIRScout 16x16` (`14` sources, `16` detectors, `43` channels), while the exported NIRStar headers record `NIRScout 16x24` (`sub-01`) and `NIRScout System` (`sub-02`–`sub-17`). Sidecars preserve the header-reported model strings.
 
 ## Optode positions
 
-- The converted recording files carry no optode positions. Probe layouts or positions kept in other files of the release (for example probeInfo.mat or layout files) are not converted; optodes.tsv lists the optodes with n/a coordinates.
-- Census position class: (a) MNI / template 3D.
+- The converted SNIRF recordings carry no 3D optode coordinates (`NaN` in the SNIRF probe, `n/a` in `sub-*/nirs/*_optodes.tsv`) because the NIRx `.hdr` recording headers contained no coordinates and separate `probeInfo.mat` files were not merged. `NIRSPlacementScheme` in `*_nirs.json` documents the bilateral superior temporal sulcus and middle temporal gyrus 10-10 cap placement reported in Giorjiani et al. (2021).
 
 ## Events
 
-- 3066 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
-- Condition labels found by the census (in the release files; not necessarily in events.tsv): 10; 11; 12; 13; 2; 3; 4; 5; 6; 7; 8; 9.
+- `3066` events total across the `17` `sub-*/nirs/*_task-timingbiologicalmotion_events.tsv` tables (extracted from the NIRx `.hdr`/`.evt` marker tables; `duration` is `n/a` because the hardware markers record event onsets only).
+- Marker code key (`task-timingbiologicalmotion_events.json`):
+  - `12`: temporal reproduction onset.
+  - `13`: inter-stimulus interval onset.
+  - `1`–`11`: stimulus onset integer trigger codes recorded by NIRStar for the biological and non-biological motion movie clips (`0.2`, `0.4`, `6.4`, `12.8`, or `25.6` fps; `15` s presentation duration). Because NIRStar assigned integer indices `1`–`11` per session without a fixed global 1-to-1 header legend and row counts in the separate `Triggers/*.txt` files (`180` rows) differed by `1` marker in `9` of `17` recordings (`179`–`181` hardware markers), the original integer marker codes `1`–`13` from `.hdr` are preserved without guessing.
 
-## Known gaps
+## Derivatives and code
 
-- no licence stated by the source.
-- each .wl1/.wl2 is released zipped individually (<stem>.wl1.zip, <stem>.wl2.zip) next to the plain .hdr/.evt.
-- headers of s02-s17 state only the number of wavelengths (Wavelengths=2); 760/850 nm taken from s01 of the same release.
-- s01 also has a Homer .nirs export, .dat/.avg nirsLab derivatives; not converted (same recording).
-- Triggers/<subject>.txt (event label + onset frame, labels explained in Triggers/READ_ME.txt) not merged; events come from the NIRx header/evt.
-- Detectors_and_Probes/ (probeInfo.mat, .dat) not converted.
-
-## Source data, code and quality checks (version 1.0.2)
-
-- sourcedata/github_gmgiorjiani_timing_biologicalmotion_fnirsdataset/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
-- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
-- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
-- code/qc/: unit check OK; channel layout CONSISTENT, 2 outlier recordings.
-
-## Paper and verification
-
-- Paper: Giuliana Martinatti Giorjiani (first author) (2020). Differences in perceived durations between plausible biological and non-biological stimuli. Experimental Brain Research. https://doi.org/10.1007/s00221-020-05904-w
-- Association with this dataset: confirmed (N: Experiment III used the 17 participants of Experiment I / deposit 17 sub-* folders, 17 recordings; task: prospective temporal reproduction of biological / non-biological movie clips (Experiment III) / deposit TaskName timingbiologicalmotion; triggers README: [...]; device: NIRScout 16x16 (NIRx), 43 channels, 14 sources, 16 detectors / deposit NIRScout (NIRx), 3.90625 Hz, 760/850; 14 sources, 16 detectors, 43 pairs; authors: Giorjiani GM (first author) / deposit GitHub Gmgiorjiani/Timing_BiologicalMotion_fNIRSdataset; ReferencesAndLinks doi 10.1007/s00221-020-05904-w; dates: bioRxiv June 2019; Exp Brain Res 2020 / deposit GitHub release (2021)).
-- Checked against this deposit at commit 74ec5b686087 (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
-- No copy of the paper in this deposit: the licence of the available copy (cc-by-nc-nd) does not allow redistribution; citation and short quotes only.
-- Agrees (6): device.make (NIRx); device.sampling_rate_hz (3.9); placement.n_sources (14); placement.n_detectors (16); placement.n_channels (43); participants.n (17).
-- Filled in from the paper (2): NIRSPlacementScheme = montage relative to the 10-10 system, over superior temporal sulcus (bilateral), middle temporal gyrus (bilateral) (see [...] in *_nirs.json (17 files) (doi:10.1007/s00221-020-05904-w, page 17, paragraph 48; rule: descriptive); EthicsApprovals = protocols in the three experiments herein reported were approved by the Institutional Review Board of Federal University [...] in dataset_description.json (doi:10.1007/s00221-020-05904-w, page 7, paragraph 15).
-- Stated by the paper, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (6): placement.holder (fNIRS cap); placement.regions (superior temporal sulcus (bilateral), middle temporal gyrus (bilateral)); participants.age_mean (23); participants.age_sd (3.7); participants.age_unit (years); participants.population (adults).
-- Disagrees (1): device.model: deposit NIRScout System, NIRScout 16x24, paper NIRScout 16x16. The data were kept; see Known issues.
-- Ethics (paper): "protocols in the three experiments herein reported were approved by the Institutional Review Board of Federal University of ABC" (doi:10.1007/s00221-020-05904-w, page 7, paragraph 15).
-
-## Known issues
-
-- Paper/report check, device.model: the paper states NIRScout 16x16 (doi:10.1007/s00221-020-05904-w, page 17, paragraph 48); the deposited data show NIRScout System, NIRScout 16x24. The data were kept as released (raw data are the reference).
-## SNIRF container notes
-- Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered.
-- All 17 files open with `mne.io.read_raw_snirf` (MNE-Python 1.13.2) and pass the pysnirf2 validator; the data arrays are identical to the previous version.
+- `derivatives/neuralreport/`: automated NeuralReport quality-control summary (`dataset_description.json`, `README.md`, `summary.json`, and self-contained inline-SVG `report.html`).
+- `code/`: converter snapshot (`code/conversion/`), paper-to-metadata verification table (`code/paper_match/`), example MNE-Python processing pipeline (`code/processing/`), and channel/unit check summaries (`code/qc/`).

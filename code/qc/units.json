@@ -1,7 +1,7 @@
 {
  "id": "github_gmgiorjiani_timing_biologicalmotion_fnirsdataset",
  "qc_version": "qc-1",
- "tree": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work/github_gmgiorjiani_timing_biologicalmotion_fnirsdataset/bids",
+ "tree": "<redacted-workspace-path>",
  "n_recordings": 17,
  "n_read": 17,
  "read_errors": [],

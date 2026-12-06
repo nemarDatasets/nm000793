@@ -4,7 +4,7 @@
   "title": "Gmgiorjiani/Timing_BiologicalMotion_fNIRSdataset",
   "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 17 participants performing a prospective temporal reproduction task with biological and non-biological movie clips. It supports research on how perceived duration differs between plausible biological and non-biological motion stimuli. The data were recorded with a NIRx NIRScout system at 3.90625 Hz and converted to BIDS-NIRS (SNIRF) without signal changes.",
   "methods_description": "fNIRS was recorded with a NIRx NIRScout 16x24 system (14 sources, 16 detectors, 43 channels, 760/850 nm, 3.90625 Hz) while participants performed a prospective temporal reproduction task with biological and non-biological movie clips. NIRx exports were converted to SNIRF 1.1 with events taken from the header marker table, and no signal was filtered or resampled.",
-  "license": "unknown",
+  "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
     "Gmgiorjiani": {},
@@ -75,25 +75,15 @@
     "645 MB (182 files)"
   ],
   "formats": [
-    ".avg",
-    ".dat",
-    ".evt",
-    ".hdr",
-    ".inf",
+    ".html",
     ".json",
-    ".mat",
     ".md",
-    ".nirs",
     ".py",
-    ".rproj",
-    ".set",
     ".sh",
     ".snirf",
-    ".tpl",
     ".tsv",
     ".txt",
-    ".yml",
-    ".zip"
+    ".yml"
   ],
   "source_hash": "c2b99fe99657690332269785b7e5c38c747cd43af41e4be9ca127579f19de993"
 }

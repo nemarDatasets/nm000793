@@ -1,5 +1,5 @@
 {
   "participant_id": {
-    "Description": "BIDS subject label (source code kept when it is a plain code; otherwise replaced by p### to avoid identifying names)"
+    "Description": "De-identified BIDS participant identifier (sub-01 through sub-17) for the 17 healthy adult participants of Experiment III in Giorjiani et al. (2021)."
   }
 }

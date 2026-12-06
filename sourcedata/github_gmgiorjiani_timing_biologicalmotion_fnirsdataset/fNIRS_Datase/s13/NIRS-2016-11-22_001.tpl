@@ -1,1 +1,0 @@
-/annex/objects/SHA256E-s600--7346328912f4bd9ad1e86bff16d0ab6fe0f7d76bd296693d30259c42422ea691.tpl
