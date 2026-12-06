@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "Gmgiorjiani/Timing_BiologicalMotion_fNIRSdataset",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 17 participants performing a prospective temporal reproduction task with biological and non-biological movie clips. It supports research on how perceived duration differs between plausible biological and non-biological motion stimuli. The data were recorded with a NIRx NIRScout system at 3.90625 Hz and converted to BIDS-NIRS (SNIRF) without signal changes.",
-  "methods_description": "fNIRS was recorded with a NIRx NIRScout 16x24 system (14 sources, 16 detectors, 43 channels, 760/850 nm, 3.90625 Hz) while participants performed a prospective temporal reproduction task with biological and non-biological movie clips. NIRx exports were converted to SNIRF 1.1 with events taken from the header marker table, and no signal was filtered or resampled.",
+  "description": "Raw continuous-wave functional near-infrared spectroscopy (fNIRS) recordings from 17 healthy undergraduate participants performing a prospective temporal reproduction task (Experiment III of Giorjiani et al.). Participants viewed biological and non-biological motion movie clips presented at five frame rates, while NIRx NIRScout recordings were acquired over bilateral superior temporal sulcus and middle temporal gyrus regions. The data are provided in BIDS-NIRS format as SNIRF files with event markers.",
+  "methods_description": "fNIRS data were acquired with a NIRx NIRScout system (14 sources, 16 detectors, 43 source-detector pairs, wavelengths 760 and 850 nm) at 3.90625 Hz. The task involved reproducing the duration of biological and non-biological motion clips shown at 0.2, 0.4, 6.4, 12.8, and 25.6 fps. Native NIRx exports were converted to SNIRF 1.1 without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,21 +19,24 @@
       "term": "fNIRS"
     },
     {
-      "term": "biological motion"
-    },
-    {
-      "term": "time perception"
-    },
-    {
-      "term": "temporal reproduction"
-    },
-    {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
-      "term": "SNIRF"
+      "term": "time perception"
+    },
+    {
+      "term": "biological motion"
+    },
+    {
+      "term": "temporal reproduction"
+    },
+    {
+      "term": "superior temporal sulcus"
+    },
+    {
+      "term": "middle temporal gyrus"
     }
   ],
   "related_identifiers": [
@@ -72,7 +75,7 @@
     "nirs"
   ],
   "sizes": [
-    "645 MB (182 files)"
+    "645 MB (183 files)"
   ],
   "formats": [
     ".html",
@@ -85,5 +88,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "c2b99fe99657690332269785b7e5c38c747cd43af41e4be9ca127579f19de993"
+  "source_hash": "b74e8bdfd3390446d73a24486ba8caa9f352c12620a3166761e0c8becba18e08"
 }
