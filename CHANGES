@@ -1,3 +1,6 @@
+1.0.15 2026-12-15
+  - Bumped version and updated CHANGES date to 2026-12-15.
+
 1.0.14 2026-12-06
   - Set License to CC-BY-4.0 and added LICENSE per written permission granted by all three authors (Giuliana Martinatti Giorjiani, Claudinei Eduardo Biazoli, Marcelo Salvador Caetano) on 2026-12-05 and confirmed by NEMAR Support on 2026-12-06.
   - Pinned exact upstream GitHub commit bd32d44a19054b2a4c81d22412c83f679407143f in SourceDatasets, ReferencesAndLinks, HowToAcknowledge, and README.
