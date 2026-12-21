@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Gmgiorjiani/Timing_BiologicalMotion_fNIRSdataset",
-  "description": "Raw continuous-wave fNIRS recordings from 17 healthy undergraduate participants performing a prospective temporal reproduction task (Experiment III of Giorjiani et al.). Participants viewed biological and non-biological motion movie clips at five frame rates while hemodynamic activity was recorded over bilateral superior temporal sulcus and middle temporal gyrus. The data are converted to BIDS-NIRS with SNIRF 1.1 files and event markers.",
-  "methods_description": "Recordings used a NIRx NIRScout system with 14 sources and 16 detectors (43 source-detector pairs, 760 and 850 nm, 86 channels) sampled at 3.90625 Hz. Caps followed a 10-10 placement over bilateral superior temporal sulcus and middle temporal gyrus. Stimuli were biological and non-biological motion clips at 0.2, 0.4, 6.4, 12.8 and 25.6 fps, each shown for 15 s, followed by temporal reproduction. Raw amplitudes were converted to SNIRF without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 17 healthy undergraduate participants performing a prospective temporal reproduction task (Experiment III of Giorjiani et al., 2021). Participants viewed biological and non-biological motion movie clips presented at five frame rates (0.2 to 25.6 fps) while continuous-wave NIRx NIRScout data were acquired over bilateral superior temporal sulcus and middle temporal gyrus regions. The data are converted to BIDS-NIRS in SNIRF 1.1 format, with event markers and channel metadata.",
+  "methods_description": "Recordings were acquired with a NIRx NIRScout system (14 sources, 16 detectors, 43 source-detector pairs, 760 and 850 nm wavelengths, 86 continuous-wave amplitude channels) at 3.90625 Hz. Optodes were placed on a 10-10 cap over bilateral superior temporal sulcus and middle temporal gyrus. Participants reproduced the duration of 15 s biological and non-biological motion clips. Native NIRx exports were converted to SNIRF 1.1 without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -18,21 +18,19 @@
       "term": "fNIRS"
     },
     {
-      "term": "Time Perception",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D013998"
+      "term": "near-infrared spectroscopy"
     },
     {
       "term": "biological motion"
+    },
+    {
+      "term": "time perception"
     },
     {
       "term": "temporal reproduction"
     },
     {
       "term": "superior temporal sulcus"
-    },
-    {
-      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -84,5 +82,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "26a11ada77f45c5afb938f79a80b1667103617e9346ba576ea7c40bcd78b575c"
+  "source_hash": "54a4534120a141d770a714eaa438ac6dc2350eac570e20a0a15e5e289db1ac5b"
 }
