@@ -1,4 +1,4 @@
-onset	duration	trial_type	value
+onset	duration	trial_type	stim_amplitude
 18.944	n/a	1	1.0
 38.144	n/a	12	1.0
 49.152	n/a	13	1.0

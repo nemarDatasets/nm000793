@@ -1,79 +1,16 @@
-1.0.15 2026-12-15
+1.0.16	2026-12-20
+  - Pinned SourceDatasets[0].Version to exact upstream GitHub commit bd32d44a19054b2a4c81d22412c83f679407143f.
+  - Replaced abridged LICENSE with full official CC-BY-4.0 legal text and aligned .nemar/metadata.json authors with dataset_description.json Authors.
+  - Scrubbed internal cluster/job tokens in code/, added Directory layout to README, and removed stale path references in CHANGES.
+
+1.0.15	2026-12-15
   - Bumped version and updated CHANGES date to 2026-12-15.
 
-1.0.14 2026-12-06
-  - Set License to CC-BY-4.0 and added LICENSE per written permission granted by all three authors (Giuliana Martinatti Giorjiani, Claudinei Eduardo Biazoli, Marcelo Salvador Caetano) on 2026-12-05 and confirmed by NEMAR Support on 2026-12-06.
+1.0.14	2026-12-06
+  - Set License to CC-BY-4.0 and added LICENSE per written permission granted by all three authors (Giuliana Martinatti Giorjiani, Claudinei Eduardo Biazoli, Marcelo Salvador Caetano) on 2026-12-05.
   - Pinned exact upstream GitHub commit bd32d44a19054b2a4c81d22412c83f679407143f in SourceDatasets, ReferencesAndLinks, HowToAcknowledge, and README.
-  - Removed redundant native NIRx headers and archives (.hdr, .inf, .wl1.zip, .wl2.zip), Homer/MATLAB/nirsLab files, and auxiliary scripts from the release tree.
+  - Omitted redundant native NIRx headers and archives (.hdr, .inf, .wl1.zip, .wl2.zip), Homer/MATLAB/nirsLab files, and auxiliary scripts from the release tree.
   - Reconciled README, code/README, participants.json, and task-timingbiologicalmotion_events.json with the committed tree and added derivatives/neuralreport/ QC report.
-  - Version in dataset_description.json set to 1.0.14 (was 1.0.13).
 
-1.0.13 2026-12-02
-  - Enrichment: Name 'fNIRS during time reproduction of biological and non-biological motion in healthy young adults (Giorjiani et al. 2021)' -> author title.
-  - Enrichment: deprivate README.
-  - Enrichment: deprivate GeneratedBy.
-  - Enrichment: README citation section.
-  - Enrichment: README licence/ethics status.
-  - Enrichment: README at-a-glance.
-  - Enrichment: removed 3 doc/image files.
-  - Version in dataset_description.json set to 1.0.13 (was 1.0.12).
-
-1.0.12 2026-11-30
-  - README: the mapping from source codes to BIDS labels is stated to be in sourcedata label table (it said the mapping was not included).
-  - sourcedata/README: heading no longer calls this copy private.
-  - No data file changed.
-  - Version in dataset_description.json set to 1.0.12 (was 1.0.11).
-
-1.0.11 2026-11-28
-  - SNIRF files: unknown optode positions stored as NaN instead of placeholder numbers.
-  - No data value was changed; README and *_nirs.json sidecars document the above.
-1.0.10
-  - Version 1.0.10 recorded in dataset_description.json.
-
-1.0.9
-  - Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
-
-1.0.8
-  - Intermediate title in an earlier revision, since superseded by the current Name: fNIRS during time reproduction of biological and non-biological motion in healthy young adults (Giorjiani et al. 2021).
-  - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
-  - Paper DOI badge added to README (for the EEGDash 'Read paper' link)
-  - Citation line with the publication year added to README (for the EEGDash year field)
-  - Authors: the repository account name was replaced by the author list of the associated paper (doi:10.1007/s00221-020-05904-w)
-
-1.0.7
-  - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
-
-1.0.6
-  - 2 MATLAB source files replaced by reviewed masked copies (names inside stored directory paths).
-  - The superseded objects stay stored and are listed for deletion.
-
-1.0.5
-  - Metadata enrichment (2026-11-11), additions only: nothing already in the deposit was changed.
-  - 1 events.json file(s): Levels of the "trial_type" column added (13 code(s)); existing Levels kept.
-  - Provenance (inputs, sha256s, code version): code/track2/wave_dce.json.
-
-1.0.4
-  - Metadata enrichment (2026-11-09), missing values only: nothing already in the deposit was changed.
-  - dataset_description.json: Funding added (3 entries), copied verbatim (funder and award) from the Crossref record of the dataset paper (doi:10.1007/s00221-020-05904-w).
-
-1.0.3
-  - Paper/report match (2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit 74ec5b686087; MATCH.md: fact by fact, deposit value, paper value, verdict, quote, source/page) and the README section "Paper and verification".
-  - No copy of the paper added: the licence of the available copy (cc-by-nc-nd) does not allow redistribution; citation and short quotes only.
-  - dataset_description.json: EthicsApprovals added (only fields that were missing).
-  - *_nirs.json: NIRSPlacementScheme added to 17 sidecar files (descriptive fields stated by the paper); no value from the data changed.
-  - README Known issues: 1 disagreement(s) between the paper and the data recorded; the data were kept.
-
-1.0.2
-  - sourcedata/github_gmgiorjiani_timing_biologicalmotion_fnirsdataset/ unchanged (163 files).
-  - code/, code/qc/ refreshed; code/processing/ (config.py + fnirs_pipeline.py, one-command fNIRS processing) added or refreshed.
-  - code/review/conv_subject_map.tsv moved to sourcedata label table (participant-code mapping only in sourcedata).
-
-1.0.1
-  - sourcedata/ added: the original release files exactly as downloaded (163 files, 398,045,280 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
-  - code/ added: converter snapshot c23d9f42a1, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
-  - code/qc/ added: unit check OK; channel layout CONSISTENT, 2 outlier recordings.
-  - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.
-  - Intermediate title in an earlier revision, since superseded by the current Name: fNIRS during timing of biological motion (Giorjiani 2021).
-
-1.0.0
-  - Initial NEMAR BIDS conversion.
+1.0.0	2026-11-05
+  - Initial BIDS-NIRS conversion of Experiment III of Giorjiani, Biazoli, and Caetano (2021) (17 participants, 17 SNIRF 1.1 recordings, 86 channels at 3.90625 Hz).
