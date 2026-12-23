@@ -1,3 +1,6 @@
+1.0.17	2026-12-23
+  - Kept derivatives/neuralreport/ in regular Git (.gitattributes).
+
 1.0.16	2026-12-20
   - Pinned SourceDatasets[0].Version to exact upstream GitHub commit bd32d44a19054b2a4c81d22412c83f679407143f.
   - Replaced abridged LICENSE with full official CC-BY-4.0 legal text and aligned .nemar/metadata.json authors with dataset_description.json Authors.
