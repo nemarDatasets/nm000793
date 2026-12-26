@@ -54,4 +54,4 @@ Giuliana Martinatti Giorjiani, Claudinei Eduardo Biazoli, and Marcelo Salvador C
 - `dataset_description.json`, `participants.tsv`, `participants.json`, `task-timingbiologicalmotion_events.json`, `README`, `CHANGES`, `LICENSE`
 - `sub-01/` .. `sub-17/`: `nirs/sub-*_task-timingbiologicalmotion_{nirs.snirf,nirs.json,channels.tsv,events.tsv,optodes.tsv,coordsystem.json}` (`17` participants, `17` SNIRF recordings)
 - `derivatives/neuralreport/`: automated NeuralReport quality-control summary (`dataset_description.json`, `README.md`, `summary.json`, and self-contained inline-SVG `report.html`)
-- `code/`: converter snapshot (`code/conversion/`), paper-to-metadata verification table (`code/paper_match/`), example MNE-Python processing pipeline (`code/processing/`), and channel/unit check summaries (`code/qc/`)
+- `code/`: converter snapshot (`code/conversion/`), example MNE-Python processing pipeline (`code/processing/`), and channel/unit check summaries (`code/qc/`)
