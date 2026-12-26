@@ -2,7 +2,8 @@
 
 - `conversion/scripts/fnirs_bids/`: BIDS-NIRS converter snapshot (`c23d9f42a1`) that produced the 17 SNIRF 1.1 recordings from the upstream NIRx release.
 - `conversion/reproduce.py`, `conversion/run.sh`, `conversion/requirements.txt`, `conversion/inputs/plan_row.json`: conversion entrypoints and metadata.
-- `paper_match/`: `MATCH.md` and `match.json` comparing deposit metadata against Giorjiani et al. (2021) (`doi:10.1007/s00221-020-05904-w`).
 - `processing/`: `config.py` and `fnirs_pipeline.py` example MNE-Python fNIRS processing script.
 - `qc/`: `README`, `units.json`, `channels.json`, and `recordings.tsv` channel and signal checks.
 - `summary.json`: conversion summary (`17` participants, `17` SNIRF recordings, `13.384` h).
+
+The conversion scripts are an archival snapshot. The native release and the original census inputs are external to this deposit. The processing example requires valid optode distances for haemoglobin conversion.

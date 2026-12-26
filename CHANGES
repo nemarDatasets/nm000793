@@ -1,3 +1,8 @@
+1.0.19	2026-12-26
+  - Quoted the published ethics approval and clarified the written CC-BY-4.0 permission.
+  - Reconciled the source inventory, event counts and model descriptions with the source and BIDS files.
+  - Corrected the code inventory and regenerated the NeuralReport quality summary.
+
 1.0.18	2026-12-26
   - Scrubbed scheduler-specific wording from derivatives/neuralreport/ QC config text.
   - Confirmed committed SNIRF SubjectID and date fields contain only de-identified codes and "unknown" dates.
