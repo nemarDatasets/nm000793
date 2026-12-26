@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Gmgiorjiani/Timing_BiologicalMotion_fNIRSdataset",
-  "description": "This dataset contains continuous-wave functional near-infrared spectroscopy (fNIRS) recordings from 17 healthy undergraduate participants performing a prospective temporal reproduction task (Experiment III of Giorjiani et al., 2021). Participants viewed biological and non-biological motion movie clips presented at five frame rates (0.2 to 25.6 fps). Recordings were made over bilateral superior temporal sulcus and middle temporal gyrus with a NIRx NIRScout system (43 channels, 760 and 850 nm). The data are converted to BIDS-NIRS in SNIRF format.",
-  "methods_description": "Data were acquired with a NIRx NIRScout system (14 sources, 16 detectors, 43 source-detector pairs, wavelengths 760 and 850 nm) at 3.90625 Hz, with a 10-10 cap placed over the bilateral superior temporal sulcus and middle temporal gyrus. Participants reproduced the durations of 15 s biological and non-biological motion movie clips. Native NIRx exports were converted to SNIRF 1.1 without filtering or resampling.",
+  "description": "This dataset contains fNIRS recordings from 17 healthy undergraduate participants performing a prospective temporal reproduction task (Experiment III of Giorjiani et al., 2021). Participants viewed biological and non-biological motion movie clips presented at five frame rates. Continuous-wave NIRx NIRScout recordings (760 and 850 nm) were converted to BIDS-NIRS with SNIRF 1.1 files, covering bilateral superior temporal sulcus and middle temporal gyrus regions.",
+  "methods_description": "Recordings used a NIRx NIRScout system with 14 sources and 16 detectors (43 source-detector pairs, 86 channels at 760 and 850 nm), sampled at 3.90625 Hz. Participants reproduced the durations of biological and non-biological motion clips shown at 0.2, 0.4, 6.4, 12.8 and 25.6 fps. Optodes were placed on a 10-10 cap over bilateral superior temporal sulcus and middle temporal gyrus. Raw continuous-wave amplitudes were saved without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -18,10 +18,12 @@
       "term": "fNIRS"
     },
     {
-      "term": "biological motion"
+      "term": "Time Perception",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D013998"
     },
     {
-      "term": "time perception"
+      "term": "biological motion"
     },
     {
       "term": "temporal reproduction"
@@ -84,5 +86,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "f474f1d252de5b40a3bc5c06635d18819621661b23c4bbca1bef16771e6de771"
+  "source_hash": "2f1da9f3bbe950ee55aeac33441d9200c12e3acb002cb6efd3d165db3d6cfed3"
 }
