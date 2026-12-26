@@ -251,7 +251,7 @@
         "runtime": 0.00014789775013923645
       },
       "batch": {},
-      "slurm_queue": {},
+      "batch_queue": {},
       "subject_compute": {},
       "extractor_prepare": {},
       "cluster": "auto",

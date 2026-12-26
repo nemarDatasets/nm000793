@@ -1,3 +1,7 @@
+1.0.18	2026-12-26
+  - Scrubbed scheduler-specific wording from derivatives/neuralreport/ QC config text.
+  - Confirmed committed SNIRF SubjectID and date fields contain only de-identified codes and "unknown" dates.
+
 1.0.17	2026-12-23
   - Kept derivatives/neuralreport/ in regular Git (.gitattributes).
 
