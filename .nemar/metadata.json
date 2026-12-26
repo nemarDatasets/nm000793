@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Gmgiorjiani/Timing_BiologicalMotion_fNIRSdataset",
-  "description": "This dataset contains fNIRS recordings from 17 healthy undergraduate participants performing a prospective temporal reproduction task (Experiment III of Giorjiani et al., 2021). Participants viewed biological and non-biological motion movie clips presented at five frame rates. Continuous-wave NIRx NIRScout recordings (760 and 850 nm) were converted to BIDS-NIRS with SNIRF 1.1 files, covering bilateral superior temporal sulcus and middle temporal gyrus regions.",
-  "methods_description": "Recordings used a NIRx NIRScout system with 14 sources and 16 detectors (43 source-detector pairs, 86 channels at 760 and 850 nm), sampled at 3.90625 Hz. Participants reproduced the durations of biological and non-biological motion clips shown at 0.2, 0.4, 6.4, 12.8 and 25.6 fps. Optodes were placed on a 10-10 cap over bilateral superior temporal sulcus and middle temporal gyrus. Raw continuous-wave amplitudes were saved without filtering or resampling.",
+  "description": "A raw BIDS-NIRS dataset of 17 continuous fNIRS recordings from Experiment III of a study on perceived duration of biological versus non-biological motion. Participants reproduced the durations of 15-second motion clips shown at several frame rates while NIRx NIRScout recordings covered temporal cortex regions including the superior temporal sulcus and middle temporal gyrus. The release includes SNIRF files, hardware event markers, and automated quality-control reports.",
+  "methods_description": "NIRx NIRScout continuous-wave fNIRS was recorded with 14 sources and 16 detectors (43 active pairs, 86 channels, two wavelengths) at 3.90625 Hz. Participants reproduced the durations of biological and non-biological motion clips played at 0.2 to 25.6 frames per second. Raw uncalibrated amplitudes were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -18,15 +18,13 @@
       "term": "fNIRS"
     },
     {
-      "term": "Time Perception",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D013998"
+      "term": "time perception"
     },
     {
       "term": "biological motion"
     },
     {
-      "term": "temporal reproduction"
+      "term": "duration reproduction"
     },
     {
       "term": "superior temporal sulcus"
@@ -34,6 +32,7 @@
     {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
@@ -86,5 +85,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "2f1da9f3bbe950ee55aeac33441d9200c12e3acb002cb6efd3d165db3d6cfed3"
+  "source_hash": "034f418c4ed3d7278ca924cefbe7589a810e2d6be3ec619496e9f9a15eb8c2e3"
 }
