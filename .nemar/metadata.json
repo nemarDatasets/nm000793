@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Gmgiorjiani/Timing_BiologicalMotion_fNIRSdataset",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 17 healthy undergraduate participants performing a prospective temporal reproduction task with biological and non-biological motion movie clips (Experiment III of Giorjiani et al., 2021). Clips were presented at five frame rates (0.2 to 25.6 fps). Data were acquired with a NIRx NIRScout over bilateral superior temporal sulcus and middle temporal gyrus and converted to BIDS-NIRS (SNIRF 1.1).",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRScout (14 sources, 16 detectors, 43 source-detector pairs, 760 and 850 nm) at 3.90625 Hz. Raw amplitude was stored unfiltered. Event markers were extracted from NIRStar headers. Optodes were placed on a 10-10 cap over bilateral superior temporal sulcus and middle temporal gyrus.",
+  "description": "This dataset contains continuous-wave functional near-infrared spectroscopy (fNIRS) recordings from 17 healthy undergraduate participants performing a prospective temporal reproduction task (Experiment III of Giorjiani et al., 2021). Participants viewed biological and non-biological motion movie clips presented at five frame rates (0.2 to 25.6 fps). Recordings were made over bilateral superior temporal sulcus and middle temporal gyrus with a NIRx NIRScout system (43 channels, 760 and 850 nm). The data are converted to BIDS-NIRS in SNIRF format.",
+  "methods_description": "Data were acquired with a NIRx NIRScout system (14 sources, 16 detectors, 43 source-detector pairs, wavelengths 760 and 850 nm) at 3.90625 Hz, with a 10-10 cap placed over the bilateral superior temporal sulcus and middle temporal gyrus. Participants reproduced the durations of 15 s biological and non-biological motion movie clips. Native NIRx exports were converted to SNIRF 1.1 without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -30,7 +30,9 @@
       "term": "superior temporal sulcus"
     },
     {
-      "term": "SNIRF"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -82,5 +84,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "466d3efaab7b394a87d8671d4b58cf8be7578d90a5be8bd276bf49daa6e12834"
+  "source_hash": "f474f1d252de5b40a3bc5c06635d18819621661b23c4bbca1bef16771e6de771"
 }
