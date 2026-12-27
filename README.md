@@ -24,7 +24,7 @@ The 17 `*_events.tsv` tables contain 3,066 hardware markers. Code 12 marks the o
 
 ## Acquisition and conversion
 
-NIRx NIRScout recordings contain 43 active source–detector pairs across 14 sources and 16 detectors. Each pair has two wavelength channels, giving 86 continuous-wave amplitude channels at 3.90625 Hz. The study describes a NIRScout 16×16. The sidecars preserve the NIRStar model strings, NIRScout 16x24 for one recording and NIRScout System for 16.
+NIRx NIRScout recordings contain 43 active source–detector pairs across 14 sources and 16 detectors. Each pair has two wavelength channels, giving 86 continuous-wave amplitude channels at 3.90625 Hz (3.91 Hz rounded). The study describes a NIRScout 16×16. The sidecars preserve the NIRStar model strings, NIRScout 16x24 for one recording and NIRScout System for 16.
 
 One recording header specifies 760 and 850 nm. The other 16 specify only the wavelength count. The conversion uses the explicit values for all recordings with this layout. It preserves the uncalibrated detector amplitudes from the wavelength files without filtering, resampling or conversion to haemoglobin concentration. Channel units are `n/a`.
 
