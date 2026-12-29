@@ -1,3 +1,7 @@
+1.0.20	2026-12-29
+  - Replaced the raw GitHub repository slug in dataset_description.json Name and README.md H1 with a descriptive human-readable title naming the fNIRS modality, biological/non-biological motion temporal reproduction task, and 17-participant cohort.
+  - Version in dataset_description.json set to 1.0.20 (was 1.0.19).
+
 1.0.19	2026-12-26
   - Quoted the published ethics approval and clarified the written CC-BY-4.0 permission.
   - Reconciled the source inventory, event counts and model descriptions with the source and BIDS files.

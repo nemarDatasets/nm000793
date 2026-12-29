@@ -1,4 +1,4 @@
-# Gmgiorjiani/Timing_BiologicalMotion_fNIRSdataset
+# fNIRS Recordings During Temporal Reproduction of Biological and Non-Biological Motion (17 Participants)
 
 This raw BIDS-NIRS dataset contains all 17 continuous fNIRS recordings from Experiment III of Giorjiani, Biazoli and Caetano (2021). Each participant contributed one recording. The 17 SNIRF files total 13.3842 hours. Experiments I and II are outside the scope of this conversion.
 
