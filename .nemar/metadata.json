@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS Recordings During Temporal Reproduction of Biological and Non-Biological Motion (17 Participants)",
-  "description": "Raw BIDS-NIRS dataset of continuous-wave fNIRS recordings from 17 participants performing a temporal reproduction task with biological and non-biological motion clips (Experiment III of Giorjiani, Biazoli and Caetano). Recordings were made with a NIRx NIRScout system with 43 source-detector pairs targeting the superior temporal sulcus and middle temporal gyrus, and are stored as SNIRF files with hardware event markers. The data support investigation of time perception and the neural processing of biological motion.",
-  "methods_description": "NIRx NIRScout recordings with 14 sources and 16 detectors (43 active pairs, 86 channels at two wavelengths) were sampled at 3.90625 Hz using a 10-10 montage over the superior temporal sulcus and middle temporal gyrus. Participants reproduced the durations of 15-second biological and non-biological motion clips played at 0.2 to 25.6 frames per second. Uncalibrated detector amplitudes were preserved without filtering, resampling or haemoglobin conversion.",
+  "description": "Raw BIDS-NIRS dataset of 17 continuous fNIRS recordings from Experiment III of Giorjiani, Biazoli and Caetano (2021), in which participants reproduced the durations of biological and non-biological motion clips. Recordings were made with a NIRx NIRScout (43 source-detector pairs, 86 channels, 3.91 Hz) over a 10-10 montage targeting the superior temporal sulcus and middle temporal gyrus. Hardware event markers and uncalibrated amplitude data are preserved in SNIRF format.",
+  "methods_description": "NIRx NIRScout continuous-wave recordings with 14 sources and 16 detectors (43 active pairs, two wavelengths, 86 channels) sampled at 3.90625 Hz. Participants reproduced the durations of 15-second biological and non-biological motion clips played at 0.2 to 25.6 frames per second. Data were converted to SNIRF without filtering, resampling or haemoglobin conversion.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -18,9 +18,7 @@
       "term": "fNIRS"
     },
     {
-      "term": "Time Perception",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D013998"
+      "term": "time perception"
     },
     {
       "term": "biological motion"
@@ -86,5 +84,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "c4280bf68f90faba4bc306b06c13c5fe78540af83567ff2a7eebe97ebb58be35"
+  "source_hash": "881586f119a2eedc6ea30c5d3700f6f1e25416e340af375de1d2aeddc5c6cf78"
 }
